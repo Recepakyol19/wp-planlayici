@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WP Planlayıcı</string>
+    <string name="accessibility_service_label">WP Planlayıcı Otomatik Gönderim</string>
+    <string name="accessibility_service_desc">Seçtiğiniz WhatsApp veya WhatsApp Business uygulamasında listedeki kişilere mesaj göndermek ve kayıtlı olmayan numaraları atlamak için kullanılır.</string>
+</resources>
